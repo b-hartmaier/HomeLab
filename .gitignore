@@ -1,0 +1,24 @@
+# VM-Images und Installationsmedien (zu groß, teils lizenzrechtlich heikel)
+*.iso
+*.qcow2
+*.img
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+
+# Zugangsdaten und Schlüssel
+*.env
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+secrets/
+*.kdbx
+
+# Betriebssystem- und Editor-Dateien
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
